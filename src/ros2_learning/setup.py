@@ -25,6 +25,7 @@ setup(
     entry_points={
         'console_scripts': [
             'circle_driver = ros2_learning.circle_driver:main',
+            'rotate_client = ros2_learning.rotate_client:main',
         ],
     },
 )
